@@ -5,7 +5,7 @@
 <a href="mailto:gustavojobs.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 ## :man: About me
-I'm a Front-end developer working on this world more or less 7 years. Im passionate for technology, especially with javascript language. Hope you have a great day.
+I'm a Software developer focused in frontend working on this world more or less 10 years. Im passionate for technology, especially with javascript language. Hope you have a great day.
 
 ## :star: Skills and Technologies
 
